@@ -11,7 +11,7 @@ export const SITE = {
 
 // Formato internacional, só dígitos: 55 + DDD + número
 export const WHATSAPP = {
-  numero: '5519996950288',
+  numero: '5519996214696',
   mensagemPadrao: 'Oi Lu! Vim pelo site e quero agendar um horário 💛',
 };
 
